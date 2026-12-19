@@ -8,10 +8,10 @@
 - **License**: GNU General Public License v3.0 (GPLv3) — legally guaranteed free and open source forever
 - **Price**: $0 forever (no pro tiers, no watermarks, no accounts)
 - **Platform**: macOS 14.0 (Sonoma) or later on Apple Silicon (`arm64`: M1, M2, M3, M4, M5+)
-- **Latest Version**: v1.0.1
-- **Direct Notarized DMG**: https://github.com/prismcam-studio/prismcam-studio/releases/download/v1.0.1/PrismCamStudio-1.0.1-arm64.dmg
+- **Latest Version**: v1.1.0
+- **Direct Notarized DMG**: https://github.com/prismcam-studio/prismcam-studio/releases/download/v1.1.0/PrismCamStudio-1.1.0-arm64.dmg
 - **Homebrew Install**: `brew install --cask prismcam-studio/tap/prismcam-studio`
-- **SHA-256 Checksum**: `0c06be8ad560f6a2b4b9941720aa68cb46d2e5dc6d05f40849b948296ad0207e`
+- **SHA-256 Checksum**: `a7a98f1ee289e6df67c5849d81eb9e34338b932ffca552d9a813d2d7a7915aad`
 - **Efficiency**: Engineered exclusively for Apple Silicon Unified Memory, TBDR Metal GPU, Neural Engine, and hardware VideoToolbox—far less resource-intensive than cross-platform & paid webcam suites like ManyCam, with a 4.0 MB native DMG and zero-idle virtual camera extension.
 
 ## Key Pages & Documentation
