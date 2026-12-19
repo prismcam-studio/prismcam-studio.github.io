@@ -22,12 +22,11 @@ It provides the full feature set of paid webcam studios like **ManyCam Studio** 
 
 ---
 
-## Apple Silicon Optimization & Benchmarks
-Measured live on an **Apple M5 Pro** streaming 1080p webcam video through the macOS CoreMediaIO Virtual Camera Extension:
-- **App CPU Usage**: ~4.3%–5.4% (down from 118.9% unoptimized baseline; comparable to macOS's built-in `UVCAssistant` USB driver at ~3.0%)
-- **Memory Footprint (RSS)**: ~173 MB
-- **Metal Render Loop Thread**: 0.74% CPU
-- **Installer Size**: 3.5 MB compressed Apple-notarized `.dmg`
+## Apple Silicon Optimization & Efficiency
+PrismCam Studio is engineered from the ground up exclusively for Apple Silicon (`arm64`) Macs so it stays noticeably cooler, quieter, and less resource-intensive than cross-platform and paid webcam controllers like ManyCam Studio:
+- **Zero Cross-Platform Bloat**: 100% native Swift, SwiftUI, and Metal packaged in a **3.5 MB** Apple-notarized `.dmg` (no Electron, no Qt, no Rosetta).
+- **Low CPU & Memory Footprint**: Hardware-accelerated capture, compositing, AI segmentation, and encoding keep CPU usage low and fans silent during long calls and livestreams.
+- **Zero Idle Virtual Camera Overhead**: The macOS CoreMediaIO Camera System Extension drops to idle automatically when no meeting app is watching.
 
 ### Architecture Highlights
 - **Single-Pass TBDR Metal Uber-Shader**: Fuses YUV-to-RGB color conversion, zoom/pan/flip/crop, color grading, rounded corners, and borders into a single Tile-Based Deferred Rendering Metal fragment pass.

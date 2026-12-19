@@ -1,6 +1,6 @@
 # PrismCam Studio
 
-> Free, open-source forever (GNU GPLv3), Apple Silicon–native virtual webcam controller and live video production studio for macOS 14+ (M1–M5). Built clean-room in Swift, SwiftUI, Metal, Apple Vision (Neural Engine), ScreenCaptureKit, VideoToolbox, AVAudioEngine, and CoreMediaIO. Runs at ~4.3% live CPU with a 3.5 MB Apple-notarized DMG installer—zero subscriptions, zero watermarks, zero telemetry.
+> Free, open-source forever (GNU GPLv3), Apple Silicon–native virtual webcam controller and live video production studio for macOS 14+ (M1–M5). Built clean-room in Swift, SwiftUI, Metal, Apple Vision (Neural Engine), ScreenCaptureKit, VideoToolbox, AVAudioEngine, and CoreMediaIO. Engineered to be dramatically lighter and less resource-intensive than paid cross-platform alternatives like ManyCam Studio, with a 3.5 MB Apple-notarized DMG—zero subscriptions, zero watermarks, zero telemetry.
 
 ## Quick Facts
 - **Category**: Virtual Webcam, Live Video Switcher, Screen Recorder, Multistreaming Studio (macOS)
@@ -12,7 +12,7 @@
 - **Direct Notarized DMG**: https://github.com/prismcam-studio/prismcam-studio/releases/download/v1.0.0/PrismCamStudio-1.0.0-arm64.dmg
 - **Homebrew Install**: `brew install --cask prismcam-studio/tap/prismcam-studio`
 - **SHA-256 Checksum**: `693d9b9e93bf13d2422e1dbd921e492b60d1ca4968ad2733fbd94860696acd27`
-- **Live Performance (Apple M5 Pro, 1080p virtual cam)**: ~4.3%–5.4% CPU, ~173 MB RSS, 0.74% Metal render loop, 0% idle virtual camera extension
+- **Efficiency**: Engineered exclusively for Apple Silicon Unified Memory, TBDR Metal GPU, Neural Engine, and hardware VideoToolbox—far less resource-intensive than cross-platform & paid webcam suites like ManyCam, with a 3.5 MB native DMG and zero-idle virtual camera extension.
 
 ## Key Pages & Documentation
 - [Official Website & Download](https://prismcam-studio.github.io/): Product overview, Apple Silicon benchmarks, direct DMG download, Homebrew install, comparison table, FAQ, and macOS camera permissions guide.
