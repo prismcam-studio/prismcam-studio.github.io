@@ -40,6 +40,23 @@
     if (el) el.href = linkMap[id];
   });
 
+  // Copy Homebrew command button
+  var copyBtn = document.getElementById("copy-brew-btn");
+  var brewCmd = document.getElementById("brew-cmd");
+  if (copyBtn && brewCmd) {
+    copyBtn.addEventListener("click", function () {
+      var text = brewCmd.textContent || "";
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(function () {
+          copyBtn.textContent = "Copied!";
+          setTimeout(function () {
+            copyBtn.textContent = "Copy";
+          }, 1800);
+        });
+      }
+    });
+  }
+
   // Query GitHub Releases API to wire direct DMG download & version badge
   fetch("https://api.github.com/repos/" + owner + "/" + repo + "/releases/latest", {
     headers: { Accept: "application/vnd.github+json" }
