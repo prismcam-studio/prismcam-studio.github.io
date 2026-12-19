@@ -125,244 +125,244 @@
   </script>
 </head>
 <body>
-  <div class="ambient-glow" aria-hidden="true"></div>
-
-  <header class="site-header">
-    <div class="container header-inner">
+  <header class="topbar">
+    <div class="wrap topbar-inner">
       <a class="brand" href="#">
-        <img src="assets/org-logo.png" alt="PrismCam Studio Logo" class="brand-icon" width="32" height="32" />
-        <span class="brand-name">PrismCam Studio</span>
+        <img src="assets/org-logo.png" alt="PrismCam Studio" class="brand-mark" width="26" height="26" />
+        <span>PrismCam Studio</span>
       </a>
-      <nav class="nav-links" aria-label="Primary navigation">
-        <a href="#why">Why It Exists</a>
-        <a href="#apple-silicon">Apple Silicon</a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#why">Why</a>
+        <a href="#architecture">Apple Silicon</a>
+        <a href="#features">Features</a>
         <a href="#compare">Compare</a>
-        <a href="#install">Install</a>
+        <a href="#install">Permissions</a>
         <a href="#faq">FAQ</a>
-        <a id="nav-github" href="https://github.com/prismcam-studio/prismcam-studio" target="_blank" rel="noopener">GitHub</a>
+        <a id="nav-github" class="nav-external" href="https://github.com/prismcam-studio/prismcam-studio" target="_blank" rel="noopener">GitHub</a>
       </nav>
     </div>
   </header>
 
   <main>
-    <!-- Hero -->
+    <!-- Asymmetric Editorial Hero -->
     <section class="hero">
-      <div class="container hero-inner">
-        <div class="pill-row">
-          <span class="pill pill-green">100% Free Forever · GPLv3</span>
-          <span class="pill">Apple Silicon Native (M1 – M5)</span>
-          <span class="pill">macOS 14+</span>
-        </div>
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="kicker">macOS 14+ · Apple Silicon (M1–M5) · GNU GPLv3</p>
+          <h1>A native virtual camera studio for Mac, free forever.</h1>
+          <p class="lead">
+            PrismCam Studio is a clean-room webcam controller, scene switcher, and recorder written
+            in Swift and Metal exclusively for Apple Silicon. It gives you the features of paid apps
+            like ManyCam Studio without subscriptions, watermarks, or cross-platform bloat.
+          </p>
 
-        <h1>Pro Virtual Camera &amp; Live Studio,<br /><span class="gradient-text">Built Purely for Apple Silicon.</span></h1>
-
-        <p class="hero-subtitle">
-          All the live webcam polish of ManyCam Studio—AI virtual backgrounds, multi-scene switching,
-          UVC camera controls, slide decks, Wi-Fi phone camera, custom <code>.cube</code> LUTs,
-          and 4K60 recording—with <strong>zero subscriptions, zero watermarks, and far lower resource usage than paid cross-platform tools like ManyCam.</strong>
-        </p>
-
-        <div class="cta-row">
-          <a id="download-btn" class="btn btn-primary" href="https://github.com/prismcam-studio/prismcam-studio/releases" target="_blank" rel="noopener">
-            <span class="btn-label" id="download-label">Download for Apple Silicon</span>
-            <span class="btn-meta" id="download-meta">macOS 14+ · Free DMG</span>
-          </a>
-          <a id="source-btn" class="btn btn-secondary" href="https://github.com/prismcam-studio/prismcam-studio" target="_blank" rel="noopener">
-            View Source on GitHub
-          </a>
-        </div>
-
-        <div class="brew-bar" aria-label="Install with Homebrew">
-          <span class="brew-label">Homebrew</span>
-          <code id="brew-cmd">brew install --cask prismcam-studio/tap/prismcam-studio</code>
-          <button type="button" class="copy-btn" id="copy-brew-btn">Copy</button>
-        </div>
-
-        <p class="checksum-line" id="checksum-line">
-          Open-source under GNU GPLv3 · Signed &amp; Apple Notarized · No accounts · No telemetry
-          <span id="checksum-link-wrap" style="display:none;"> · <a id="checksum-link" href="#" target="_blank" rel="noopener">SHA-256 Checksum</a></span>
-        </p>
-
-        <!-- Highlights Bar -->
-        <div class="metrics-grid">
-          <div class="metric-card">
-            <div class="metric-value">M1–M5</div>
-            <div class="metric-label">Apple Silicon Native</div>
-            <div class="metric-sub">100% Swift, SwiftUI &amp; Metal</div>
+          <div class="actions">
+            <a id="download-btn" class="btn-main" href="https://github.com/prismcam-studio/prismcam-studio/releases" target="_blank" rel="noopener">
+              <span id="download-label">Download PrismCam Studio</span>
+              <span class="btn-sub" id="download-meta">Apple Silicon DMG · Free</span>
+            </a>
+            <a id="source-btn" class="btn-ghost" href="https://github.com/prismcam-studio/prismcam-studio" target="_blank" rel="noopener">
+              Source on GitHub
+            </a>
           </div>
-          <div class="metric-card">
-            <div class="metric-value">3.5 MB</div>
-            <div class="metric-label">Tiny Notarized DMG</div>
-            <div class="metric-sub">Zero Electron or Qt bloat</div>
+
+          <div class="brew-row" aria-label="Install with Homebrew">
+            <span class="brew-prompt">$</span>
+            <code id="brew-cmd">brew install --cask prismcam-studio/tap/prismcam-studio</code>
+            <button type="button" class="copy-btn" id="copy-brew-btn">Copy</button>
           </div>
-          <div class="metric-card">
-            <div class="metric-value">4K60</div>
-            <div class="metric-label">Hardware Accelerated</div>
-            <div class="metric-sub">Metal, Neural &amp; Media Engine</div>
-          </div>
-          <div class="metric-card">
-            <div class="metric-value">$0</div>
-            <div class="metric-label">Free Forever</div>
-            <div class="metric-sub">Legally protected by GPLv3</div>
-          </div>
-        </div>
-      </div>
-    </section>
 
-    <!-- Why It Exists -->
-    <section id="why" class="section">
-      <div class="container">
-        <div class="section-head">
-          <span class="eyebrow">THE STORY</span>
-          <h2>Why PrismCam Studio Was Created</h2>
-        </div>
-
-        <div class="story-grid">
-          <article class="card story-card">
-            <h3>No More Subscription Paywalls</h3>
-            <p>
-              Turning your Mac webcam into a polished presenter camera shouldn't require a recurring
-              "Studio" subscription, intrusive watermarks on free tiers, or cloud logins.
-              PrismCam Studio unlocks every feature—4K60 output, AI backgrounds, slide decks,
-              multistreaming, and custom LUTs—for everyone, with <strong>zero paid tiers forever</strong>.
-            </p>
-          </article>
-
-          <article class="card story-card">
-            <h3>Native Speed, Not Cross-Platform Bloat</h3>
-            <p>
-              Legacy webcam controllers and cross-platform broadcast suites carry years of Intel/Windows
-              compatibility layers that spin up fans and burn battery on MacBooks. PrismCam Studio was
-              written clean-room in <strong>Swift, SwiftUI, and Metal</strong> specifically for Apple Silicon's
-              Unified Memory, Neural Engine, and Media Engine.
-            </p>
-          </article>
-
-          <article class="card story-card">
-            <h3>Free Forever by Legal Design</h3>
-            <p>
-              Licensed under the <strong>GNU General Public License v3.0 (GPLv3)</strong>—the same copyleft
-              foundation trusted by Blender, HandBrake, and GIMP—PrismCam Studio guarantees that the software
-              and every derivative built from it must remain free and open source forever.
-            </p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Apple Silicon Architecture -->
-    <section id="apple-silicon" class="section section-alt">
-      <div class="container">
-        <div class="section-head">
-          <span class="eyebrow">ENGINEERED FOR M-SERIES SILICON</span>
-          <h2>Optimized for Apple Silicon, Built to Stay Quiet</h2>
-          <p class="section-lead">
-            Every frame travels through Apple's native hardware blocks without unnecessary CPU copies,
-            making PrismCam Studio dramatically less resource-intensive than cross-platform &amp; paid alternatives like ManyCam.
+          <p class="meta-note" id="checksum-line">
+            Signed &amp; Apple Notarized · No accounts · No telemetry
+            <span id="checksum-link-wrap" style="display:none;"> · <a id="checksum-link" href="#" target="_blank" rel="noopener">SHA-256</a></span>
           </p>
         </div>
 
-        <div class="arch-grid">
-          <div class="arch-item">
-            <div class="arch-num">01</div>
+        <aside class="spec-sheet" aria-label="Release specifications">
+          <div class="spec-header">
+            <img src="assets/org-logo.png" alt="PrismCam Studio Icon" width="56" height="56" class="spec-icon" />
             <div>
-              <h3>Fused TBDR Metal Uber-Shader</h3>
-              <p>
-                YUV-to-RGB conversion, digital zoom/pan/flip, crop, color grading, rounded corners, and borders
-                execute inside a single Tile-Based Deferred Rendering fragment pass on Apple's GPU.
-              </p>
+              <div class="spec-title">PrismCam Studio</div>
+              <div class="spec-sub">CoreMediaIO Virtual Camera</div>
             </div>
           </div>
 
-          <div class="arch-item">
-            <div class="arch-num">02</div>
+          <dl class="spec-list">
             <div>
-              <h3>Zero-Copy Unified Memory Capture</h3>
-              <p>
-                Webcams (<code>AVCaptureSession</code>) and displays (<code>ScreenCaptureKit</code>) stream
-                hardware-backed <code>IOSurface</code> buffers directly to Metal and CoreMediaIO with zero CPU pixel copies.
-              </p>
+              <dt>Architecture</dt>
+              <dd>Apple Silicon (<code>arm64</code>)</dd>
             </div>
-          </div>
+            <div>
+              <dt>Installer Size</dt>
+              <dd>3.5 MB notarized DMG</dd>
+            </div>
+            <div>
+              <dt>Graphics &amp; AI</dt>
+              <dd>Metal TBDR &amp; Neural Engine</dd>
+            </div>
+            <div>
+              <dt>Virtual Camera</dt>
+              <dd>Native <code>CoreMediaIO</code> extension</dd>
+            </div>
+            <div>
+              <dt>Works In</dt>
+              <dd>Zoom, Teams, Meet, FaceTime, Chrome, Safari, Firefox</dd>
+            </div>
+            <div>
+              <dt>License &amp; Cost</dt>
+              <dd>GNU GPLv3 · Free forever</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
 
-          <div class="arch-item">
-            <div class="arch-num">03</div>
-            <div>
-              <h3>Async Apple Neural Engine AI</h3>
-              <p>
-                Person segmentation for virtual backgrounds runs asynchronously on the Neural Engine with
-                temporal smoothing—keeping camera output fluid even when replacing your room live.
-              </p>
-            </div>
-          </div>
-
-          <div class="arch-item">
-            <div class="arch-num">04</div>
-            <div>
-              <h3>Hardware VideoToolbox + Zero-Idle Virtual Cam</h3>
-              <p>
-                4K60 H.264/HEVC/ProRes recording and RTMP streaming run on Apple's dedicated Media Engine,
-                while the <code>CoreMediaIO</code> Camera System Extension drops to 0% CPU when idle.
-              </p>
-            </div>
-          </div>
+    <!-- Editorial Manifesto (Single Readable Column, Not 3 Boxes) -->
+    <section id="why" class="band">
+      <div class="wrap split-section">
+        <div class="section-label">
+          <h2>Why it exists</h2>
+        </div>
+        <div class="prose">
+          <p>
+            Most Mac users who want scene switching, AI backgrounds, slide overlays, or manual webcam
+            controls end up stuck between two bad choices: recurring subscriptions like ManyCam Studio
+            and Camo Pro that lock basic tools behind annual paywalls and watermarks, or massive
+            cross-platform broadcast suites that need half a dozen plugins just to control a USB camera.
+          </p>
+          <p>
+            PrismCam Studio was built clean-room to be the straightforward Mac alternative. No Electron
+            runtime, no Qt port, no Rosetta translation, and no account wall. Every part of the pipeline
+            speaks directly to Apple's native frameworks so your MacBook stays cool and quiet during
+            long calls, workshops, and streams.
+          </p>
+          <p>
+            It is released under the <strong>GNU General Public License v3.0 (GPLv3)</strong>—the same
+            copyleft license behind Blender, GIMP, and HandBrake. That guarantees the app and any fork
+            built from it stay free and open source permanently.
+          </p>
         </div>
       </div>
     </section>
 
-    <!-- Features -->
-    <section id="features" class="section">
-      <div class="container">
-        <div class="section-head">
-          <span class="eyebrow">COMPLETE STUDIO TOOLKIT</span>
-          <h2>Everything Included Out of the Box</h2>
+    <!-- Apple Silicon Pipeline (Clean Specification List, Not Glowing Numbered Boxes) -->
+    <section id="architecture" class="band">
+      <div class="wrap split-section">
+        <div class="section-label">
+          <h2>Built for Apple Silicon</h2>
+          <p class="section-note">
+            Dramatically less resource-intensive than cross-platform &amp; paid webcam suites because
+            frames never leave Apple's hardware blocks unnecessarily.
+          </p>
         </div>
 
-        <div class="feature-grid">
-          <div class="card">
-            <h3>Multi-Scene Switcher &amp; Layouts</h3>
-            <p>Studio Dual-View (Preview → Program), 7 GPU transitions, Picture-in-Picture, Global persistent layers, 1-click split/bubble/quad layouts, and Clean Feed popout.</p>
+        <dl class="arch-list">
+          <div class="arch-row">
+            <dt>Single-pass Metal compositor</dt>
+            <dd>
+              YUV-to-RGB conversion, digital zoom, pan, flip, crop, color grading, rounded corners,
+              and borders execute inside one Tile-Based Deferred Rendering fragment pass.
+            </dd>
           </div>
-          <div class="card">
-            <h3>Every Video Source Ready</h3>
-            <p>Webcams + raw USB UVC hardware controls, ScreenCaptureKit windows &amp; draggable desktop region box, NDI®, RTSP/MJPEG IP cameras, transparent Browser sources, and SMPTE patterns.</p>
+          <div class="arch-row">
+            <dt>Zero-copy Unified Memory capture</dt>
+            <dd>
+              <code>AVCaptureSession</code> and <code>ScreenCaptureKit</code> hand hardware-backed
+              <code>IOSurface</code> buffers directly to Metal and <code>CoreMediaIO</code> with no CPU pixel copies.
+            </dd>
           </div>
-          <div class="card">
+          <div class="arch-row">
+            <dt>Asynchronous Neural Engine AI</dt>
+            <dd>
+              Person segmentation runs off the main render loop on the Apple Neural Engine with
+              temporal smoothing so background replacement stays fluid.
+            </dd>
+          </div>
+          <div class="arch-row">
+            <dt>Hardware VideoToolbox &amp; zero-idle camera</dt>
+            <dd>
+              4K60 H.264, HEVC, and ProRes recording plus RTMP encoding run on Apple's Media Engine.
+              The <code>CoreMediaIO</code> extension goes completely idle when no meeting app is watching,
+              and SwiftUI preview pauses automatically when the window is hidden.
+            </dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Features (Dense, Scannable 2-Column Index) -->
+    <section id="features" class="band">
+      <div class="wrap split-section">
+        <div class="section-label">
+          <h2>What's included</h2>
+          <p class="section-note">Every feature unlocked out of the box with no plugins required.</p>
+        </div>
+
+        <div class="feature-index">
+          <div class="feature-group">
+            <h3>Switcher &amp; Layouts</h3>
+            <p>
+              Unlimited scenes, Studio Dual-View (Preview to Program), 7 GPU transitions, interactive
+              canvas drag/resize/snap, Picture-in-Picture, persistent Global layers, 1-click split/bubble/quad
+              templates, and Clean Feed popout.
+            </p>
+          </div>
+          <div class="feature-group">
+            <h3>Cameras, Screens &amp; Network</h3>
+            <p>
+              Built-in, Continuity, and USB webcams with raw IOKit UVC hardware controls; ScreenCaptureKit
+              display, window, and draggable desktop crop box; RTSP/MJPEG IP cameras; NDI® input &amp; output;
+              transparent browser sources; and SMPTE patterns.
+            </p>
+          </div>
+          <div class="feature-group">
             <h3>Zero-App Wi-Fi Phone Camera</h3>
-            <p>Scan a QR code from any iPhone or Android browser to stream over local HTTPS Wi-Fi straight into a scene—no paid phone app or cables required.</p>
+            <p>
+              Scan a QR code from Safari or Chrome on iPhone or Android to stream your phone's camera
+              into a scene over local HTTPS Wi-Fi. No companion app to buy or install.
+            </p>
           </div>
-          <div class="card">
-            <h3>Built-In Slide Deck Presenter</h3>
-            <p>Drop in <code>.pptx</code>, <code>.key</code>, <code>.odp</code>, or multi-page <code>.pdf</code> files with Prev/Next controls, slide jump bar, crisp aspect-fit framing, and whiteboard drawing on top.</p>
+          <div class="feature-group">
+            <h3>Slide Decks &amp; Whiteboard</h3>
+            <p>
+              Load <code>.pptx</code>, <code>.key</code>, <code>.odp</code>, or multi-page <code>.pdf</code>
+              files with Prev/Next controls, slide jump bar, clean aspect-fit framing, and a 7-tool live
+              annotation &amp; whiteboard toolbar.
+            </p>
           </div>
-          <div class="card">
-            <h3>AI Backgrounds, Chroma Key &amp; <code>.cube</code> LUTs</h3>
-            <p>Neural Engine blur/image/video backgrounds, Metal green-screen chroma key with spill suppression, Face Center Stage, Beauty, and custom <code>.cube</code> 3D LUT import.</p>
+          <div class="feature-group">
+            <h3>Backgrounds, Keying &amp; <code>.cube</code> LUTs</h3>
+            <p>
+              Neural Engine blur, image, and looping video backgrounds; Metal green-screen chroma key
+              with spill suppression; Face Center Stage and Beauty; 9 color sliders, 11 studio looks,
+              and custom <code>.cube</code> 3D LUT import (including 65-point DaVinci Resolve LUTs).
+            </p>
           </div>
-          <div class="card">
-            <h3>Crash-Safe 4K60 Recording &amp; RTMP</h3>
-            <p>Fragmented MP4/MOV recording so crashes never lose footage, media audio mixed into the broadcast bus, multi-RTMP with auto-reconnect, and a full <code>AVAudioEngine</code> mixer + soundboard.</p>
+          <div class="feature-group">
+            <h3>Audio, Crash-Safe Recording &amp; RTMP</h3>
+            <p>
+              <code>AVAudioEngine</code> mixer (Mic, System Audio, Media clip audio, Soundboard) with
+              noise gate, voice EQ, and limiter; crash-safe 5-second Fragmented MP4/MOV 4K60 recording;
+              and multi-RTMP streaming with automatic reconnect.
+            </p>
           </div>
         </div>
       </div>
     </section>
 
     <!-- Comparison Table -->
-    <section id="compare" class="section section-alt">
-      <div class="container">
-        <div class="section-head">
-          <span class="eyebrow">HOW IT COMPARES</span>
-          <h2>PrismCam Studio vs. ManyCam, Camo &amp; OBS</h2>
-          <p class="section-lead">
-            Built to give Mac users the instant webcam polish of ManyCam Studio and Camo Pro with open-source freedom and native Apple Silicon speed.
-          </p>
+    <section id="compare" class="band">
+      <div class="wrap">
+        <div class="band-head">
+          <h2>How it compares</h2>
+          <p class="section-note">PrismCam Studio alongside ManyCam Studio, Camo Studio, and OBS Studio on macOS.</p>
         </div>
 
         <div class="table-wrap">
           <table class="compare-table">
             <thead>
               <tr>
-                <th scope="col">Feature</th>
+                <th scope="col">Capability</th>
                 <th scope="col" class="col-prism">PrismCam Studio</th>
                 <th scope="col">ManyCam Studio</th>
                 <th scope="col">Camo Studio</th>
@@ -371,56 +371,56 @@
             </thead>
             <tbody>
               <tr>
-                <td>Price &amp; License</td>
-                <td class="col-prism"><strong>$0 Forever (GPLv3)</strong></td>
-                <td>Paid annual subscription</td>
-                <td>Paid subscription</td>
+                <td>Price &amp; license</td>
+                <td class="col-prism"><strong>Free forever (GPLv3)</strong></td>
+                <td>Annual subscription</td>
+                <td>Annual subscription</td>
                 <td>Free (GPLv2)</td>
               </tr>
               <tr>
-                <td>Watermarks on Free Tier</td>
-                <td class="col-prism"><strong>None, ever</strong></td>
+                <td>Watermarks on free version</td>
+                <td class="col-prism"><strong>None</strong></td>
                 <td>Yes</td>
-                <td>Free tier restrictions</td>
+                <td>Free tier limits</td>
                 <td>None</td>
               </tr>
               <tr>
                 <td>Native Apple Silicon Swift &amp; Metal</td>
-                <td class="col-prism"><strong>100% Native (3.5 MB)</strong></td>
+                <td class="col-prism"><strong>Yes (3.5 MB DMG)</strong></td>
                 <td>Cross-platform</td>
                 <td>Partial</td>
                 <td>Cross-platform (Qt)</td>
               </tr>
               <tr>
-                <td>Built-In Neural Engine AI Background</td>
-                <td class="col-prism"><strong>Yes (Zero plugins)</strong></td>
-                <td>Paid tier</td>
-                <td>Paid tier</td>
-                <td>Requires 3rd-party plugin</td>
-              </tr>
-              <tr>
-                <td>Built-In USB UVC Camera Controls</td>
+                <td>Built-in Neural Engine AI background</td>
                 <td class="col-prism"><strong>Yes</strong></td>
                 <td>Paid tier</td>
                 <td>Paid tier</td>
-                <td>Requires 3rd-party plugin</td>
+                <td>Needs 3rd-party plugin</td>
               </tr>
               <tr>
-                <td>Zero-App Wi-Fi Phone Camera (QR)</td>
-                <td class="col-prism"><strong>Yes (Local HTTPS)</strong></td>
-                <td>Requires phone app</td>
-                <td>Requires phone app</td>
-                <td>Requires 3rd-party app</td>
+                <td>Built-in USB UVC hardware controls</td>
+                <td class="col-prism"><strong>Yes</strong></td>
+                <td>Paid tier</td>
+                <td>Paid tier</td>
+                <td>Needs 3rd-party plugin</td>
               </tr>
               <tr>
-                <td>Built-In Slide Deck Presenter</td>
+                <td>Zero-app Wi-Fi phone camera</td>
+                <td class="col-prism"><strong>Yes (QR + HTTPS)</strong></td>
+                <td>Requires phone app</td>
+                <td>Requires phone app</td>
+                <td>Needs 3rd-party app</td>
+              </tr>
+              <tr>
+                <td>Built-in slide deck presenter</td>
                 <td class="col-prism"><strong>Yes (.pptx / .key / .pdf)</strong></td>
                 <td>Paid tier</td>
                 <td>No</td>
-                <td>Requires workaround</td>
+                <td>Workaround required</td>
               </tr>
               <tr>
-                <td>Custom <code>.cube</code> 3D LUTs &amp; Crash-Safe Recording</td>
+                <td>Custom <code>.cube</code> LUTs &amp; crash-safe recording</td>
                 <td class="col-prism"><strong>Yes</strong></td>
                 <td>Partial</td>
                 <td>LUTs on paid tier</td>
@@ -432,87 +432,83 @@
       </div>
     </section>
 
-    <!-- 3-Step Install & macOS Permissions -->
-    <section id="install" class="section">
-      <div class="container">
-        <div class="section-head">
-          <span class="eyebrow">READY IN 60 SECONDS</span>
-          <h2>Install &amp; macOS Camera Permissions</h2>
-          <p class="section-lead">
-            macOS protects virtual cameras and screen capture with strict system permissions.
-            Follow these quick one-time steps so <strong>PrismCam Studio Virtual Camera</strong> appears in every app.
+    <!-- Install & macOS Permissions -->
+    <section id="install" class="band">
+      <div class="wrap split-section">
+        <div class="section-label">
+          <h2>Install &amp; macOS permissions</h2>
+          <p class="section-note">
+            macOS requires explicit one-time approval for Camera System Extensions and privacy access.
           </p>
         </div>
 
-        <div class="steps-grid">
-          <div class="step-card">
-            <span class="step-badge">Step 1</span>
-            <h3>Download &amp; Move to <code>/Applications</code></h3>
-            <p>
-              Download the free notarized <code>.dmg</code> above, open it, and drag
-              <strong>PrismCam Studio.app</strong> into your <strong><code>/Applications</code></strong> folder.
-              <em>(Important: macOS only allows Camera Extensions to run from <code>/Applications</code>, not Downloads or a mounted DMG.)</em>
-            </p>
-          </div>
-          <div class="step-card">
-            <span class="step-badge">Step 2</span>
-            <h3>Approve the Virtual Camera Extension</h3>
-            <p>
-              Launch PrismCam Studio → open the <strong>Output</strong> tab → click <strong>Install Virtual Camera</strong>. Then approve it once in System Settings:
-            </p>
-            <ul class="mini-list">
-              <li><strong>macOS 15 Sequoia &amp; newer:</strong> <code>System Settings → General → Login Items &amp; Extensions → Camera Extensions (ⓘ)</code> → toggle <strong>PrismCam Studio</strong> ON.</li>
-              <li><strong>macOS 14 Sonoma:</strong> <code>System Settings → Privacy &amp; Security</code> → scroll to Security → click <strong>Allow</strong>.</li>
-            </ul>
-          </div>
-          <div class="step-card">
-            <span class="step-badge">Step 3</span>
-            <h3>Restart Zoom / Browser &amp; Select It</h3>
-            <p>
-              Quit (<code>⌘Q</code>) and reopen <strong>Zoom, Teams, Chrome, Firefox, Safari, or FaceTime</strong> once.
-              Pick <strong>PrismCam Studio Virtual Camera</strong> in your video settings—you're live!
-            </p>
-          </div>
-        </div>
+        <div class="install-body">
+          <ol class="steps">
+            <li>
+              <h3>Move to <code>/Applications</code> (or use Homebrew)</h3>
+              <p>
+                Install with <code>brew install --cask prismcam-studio/tap/prismcam-studio</code>, or
+                download the notarized <code>.dmg</code> and drag <strong>PrismCam Studio.app</strong>
+                into <code>/Applications</code>. macOS will not activate a Camera Extension if the app
+                is launched from Downloads or a mounted DMG.
+              </p>
+            </li>
+            <li>
+              <h3>Approve the Virtual Camera Extension</h3>
+              <p>
+                Open PrismCam Studio, switch to the <strong>Output</strong> tab, and click
+                <strong>Install Virtual Camera</strong>. Then approve it once in System Settings:
+              </p>
+              <ul>
+                <li><strong>macOS 15 Sequoia &amp; newer:</strong> <code>System Settings → General → Login Items &amp; Extensions → Camera Extensions (ⓘ)</code> → toggle <strong>PrismCam Studio</strong> ON.</li>
+                <li><strong>macOS 14 Sonoma:</strong> <code>System Settings → Privacy &amp; Security</code> → scroll to Security → click <strong>Allow</strong>.</li>
+              </ul>
+            </li>
+            <li>
+              <h3>Restart your call app once</h3>
+              <p>
+                Quit (<code>⌘Q</code>) and reopen Zoom, Teams, Chrome, Firefox, Safari, or FaceTime.
+                Choose <strong>PrismCam Studio Virtual Camera</strong> in your video settings.
+              </p>
+            </li>
+          </ol>
 
-        <div class="perm-panel">
-          <div class="perm-panel-head">
-            <h3>Quick macOS Privacy Permissions Guide</h3>
-            <p>PrismCam Studio includes built-in 1-click permission shortcuts, or you can toggle them anytime under <code>System Settings → Privacy &amp; Security</code>:</p>
-          </div>
-          <div class="perm-grid">
-            <div class="perm-item">
-              <div class="perm-title">Camera <span class="perm-tag req">Required</span></div>
-              <p>Lets PrismCam Studio capture your built-in Mac webcam, Continuity Camera, or USB webcams.</p>
-            </div>
-            <div class="perm-item">
-              <div class="perm-title">Microphone <span class="perm-tag req">Required for Audio</span></div>
-              <p>Powers the live audio mixer, noise gate, voice EQ, local recordings, and RTMP streams.</p>
-            </div>
-            <div class="perm-item">
-              <div class="perm-title">Screen &amp; System Audio <span class="perm-tag opt">Optional</span></div>
-              <p>Only needed if you add Desktop, Window, Custom Region, or System Audio capture to a scene.</p>
-            </div>
-            <div class="perm-item">
-              <div class="perm-title">Local Network <span class="perm-tag opt">Optional</span></div>
-              <p>Only needed if you connect your phone over Wi-Fi (QR Mobile Companion), NDI®, or LAN feeds.</p>
-            </div>
-          </div>
-          <div class="trouble-bar">
-            <strong>Quick Troubleshooting:</strong>
-            If a browser or Zoom doesn't list <em>PrismCam Studio Virtual Camera</em> right away, confirm the app is running from <code>/Applications</code>, verify the Camera Extension toggle is ON, and quit (<code>⌘Q</code>) + reopen the meeting app once.
-            If the preview says <code>READY</code>, simply keep PrismCam Studio open with an active source selected.
+          <div class="perms-block">
+            <h3>Privacy permissions (<code>System Settings → Privacy &amp; Security</code>)</h3>
+            <dl class="perms-list">
+              <div>
+                <dt>Camera <span>Required</span></dt>
+                <dd>Reads your Mac webcam, Continuity Camera, or USB webcams.</dd>
+              </div>
+              <div>
+                <dt>Microphone <span>For audio</span></dt>
+                <dd>Feeds the audio mixer, noise gate, voice EQ, recordings, and RTMP streams.</dd>
+              </div>
+              <div>
+                <dt>Screen &amp; System Audio <span>Optional</span></dt>
+                <dd>Needed only when capturing displays, windows, regions, or desktop audio.</dd>
+              </div>
+              <div>
+                <dt>Local Network <span>Optional</span></dt>
+                <dd>Needed only for the Wi-Fi Mobile Companion phone camera, NDI®, or LAN feeds.</dd>
+              </div>
+            </dl>
+            <p class="trouble-note">
+              <strong>Troubleshooting:</strong> If Zoom or Chrome doesn't list PrismCam Studio yet,
+              verify the app is in <code>/Applications</code>, confirm the Camera Extension toggle is ON,
+              and quit (<code>⌘Q</code>) + reopen the meeting app once. If the feed displays <code>READY</code>,
+              keep PrismCam Studio open with a source selected.
+            </p>
           </div>
         </div>
       </div>
     </section>
 
     <!-- FAQ -->
-    <section id="faq" class="section section-alt">
-      <div class="container">
-        <div class="section-head">
-          <span class="eyebrow">FREQUENTLY ASKED QUESTIONS</span>
-          <h2>Common Questions About PrismCam Studio</h2>
+    <section id="faq" class="band">
+      <div class="wrap split-section">
+        <div class="section-label">
+          <h2>FAQ</h2>
         </div>
 
         <div class="faq-list">
@@ -521,14 +517,15 @@
             <p>
               Yes. PrismCam Studio is licensed under the <strong>GNU General Public License v3.0 (GPLv3)</strong>.
               Every feature—4K60 recording, AI virtual backgrounds, UVC camera controls, slide decks, Wi-Fi mobile camera,
-              custom <code>.cube</code> LUTs, and multi-RTMP streaming—is 100% free with zero watermarks, zero subscriptions, and zero telemetry forever.
+              custom <code>.cube</code> LUTs, and multi-RTMP streaming—is 100% free with zero watermarks, zero subscriptions,
+              and zero telemetry forever.
             </p>
           </details>
 
           <details class="faq-item">
             <summary>Is PrismCam Studio a free ManyCam Studio or Camo alternative for Mac?</summary>
             <p>
-              Yes. PrismCam Studio was created specifically as a clean-room, free, Apple Silicon–native replacement for paid
+              Yes. PrismCam Studio was built specifically as a clean-room, free, Apple Silicon–native replacement for paid
               macOS webcam controllers like ManyCam Studio and Camo Pro, delivering multi-scene switching, AI backgrounds,
               UVC controls, slide presentation tools, and whiteboard drawing natively in Swift and Metal.
             </p>
@@ -537,9 +534,9 @@
           <details class="faq-item">
             <summary>Which video call apps and browsers work with PrismCam Studio Virtual Camera?</summary>
             <p>
-              Because PrismCam Studio ships with Apple's official signed and notarized <code>CoreMediaIO</code> Camera System Extension,
-              <strong>PrismCam Studio Virtual Camera</strong> works system-wide in Zoom, Microsoft Teams, Google Meet, FaceTime,
-              Slack, Discord, Safari, Chrome, Edge, Arc, Brave, and Firefox.
+              Because PrismCam Studio uses Apple's signed and notarized <code>CoreMediaIO</code> Camera System Extension,
+              <strong>PrismCam Studio Virtual Camera</strong> works system-wide in Zoom, Microsoft Teams, Google Meet,
+              FaceTime, Slack, Discord, Safari, Chrome, Edge, Arc, Brave, and Firefox.
             </p>
           </details>
 
@@ -548,26 +545,26 @@
             <p>
               Unlike cross-platform Electron or Qt webcam suites, PrismCam Studio is written natively in Swift and Metal
               exclusively for Apple Silicon—using a fused single-pass Metal TBDR uber-shader, zero-copy <code>IOSurface</code>
-              capture from <code>AVCaptureSession</code> and <code>ScreenCaptureKit</code>, asynchronous Apple Neural Engine
-              segmentation, hardware VideoToolbox encoding, occlusion-aware UI pausing, and a zero-idle <code>CoreMediaIO</code> extension.
+              capture, asynchronous Apple Neural Engine segmentation, hardware VideoToolbox encoding, occlusion-aware UI
+              pausing, and a zero-idle <code>CoreMediaIO</code> extension.
             </p>
           </details>
 
           <details class="faq-item">
             <summary>How do I enable the macOS Virtual Camera System Extension?</summary>
             <p>
-              Drag <code>PrismCam Studio.app</code> into <code>/Applications</code> (or install via Homebrew), open the <strong>Output</strong> tab,
-              click <strong>Install Virtual Camera</strong>, and toggle <strong>PrismCam Studio</strong> ON in
-              <code>System Settings → General → Login Items &amp; Extensions → Camera Extensions</code> (or <code>Privacy &amp; Security</code> on macOS 14 Sonoma).
-              Then quit (<code>⌘Q</code>) and reopen your video call app once.
+              Drag <code>PrismCam Studio.app</code> into <code>/Applications</code> (or install via Homebrew), open the
+              <strong>Output</strong> tab, click <strong>Install Virtual Camera</strong>, and toggle <strong>PrismCam Studio</strong>
+              ON in <code>System Settings → General → Login Items &amp; Extensions → Camera Extensions</code> (or
+              <code>Privacy &amp; Security</code> on macOS 14 Sonoma). Then quit (<code>⌘Q</code>) and reopen your video call app once.
             </p>
           </details>
 
           <details class="faq-item">
             <summary>Does PrismCam Studio support Intel Macs?</summary>
             <p>
-              No. PrismCam Studio is engineered exclusively for <strong>Apple Silicon (<code>arm64</code>: M1, M2, M3, M4, M5 and newer)</strong>
-              running macOS 14.0 Sonoma or later so every GPU shader, Neural Engine model, and Media Engine path can run at maximum efficiency.
+              No. PrismCam Studio targets <strong>Apple Silicon (<code>arm64</code>: M1, M2, M3, M4, M5 and newer)</strong>
+              on macOS 14.0 Sonoma or later so every GPU shader, Neural Engine pass, and Media Engine path stays lean.
             </p>
           </details>
         </div>
@@ -575,17 +572,19 @@
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <div>
-        <strong>PrismCam Studio</strong> — Free &amp; Open Source Forever under <a id="footer-license" href="https://github.com/prismcam-studio/prismcam-studio/blob/main/LICENSE" target="_blank" rel="noopener">GNU GPLv3</a>.
-      </div>
-      <div class="footer-links">
-        <a id="footer-repo" href="https://github.com/prismcam-studio/prismcam-studio" target="_blank" rel="noopener">Repository</a>
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <p>
+        <strong>PrismCam Studio</strong> · Free &amp; Open Source Forever under
+        <a id="footer-license" href="https://github.com/prismcam-studio/prismcam-studio/blob/main/LICENSE" target="_blank" rel="noopener">GNU GPLv3</a>
+      </p>
+      <nav class="footer-links" aria-label="Footer">
+        <a id="footer-repo" href="https://github.com/prismcam-studio/prismcam-studio" target="_blank" rel="noopener">GitHub</a>
         <a id="footer-releases" href="https://github.com/prismcam-studio/prismcam-studio/releases" target="_blank" rel="noopener">Releases</a>
-        <a id="footer-issues" href="https://github.com/prismcam-studio/prismcam-studio/issues" target="_blank" rel="noopener">Report an Issue</a>
+        <a href="https://github.com/prismcam-studio/homebrew-tap" target="_blank" rel="noopener">Homebrew</a>
+        <a id="footer-issues" href="https://github.com/prismcam-studio/prismcam-studio/issues" target="_blank" rel="noopener">Issues</a>
         <a href="llms.txt">llms.txt</a>
-      </div>
+      </nav>
     </div>
   </footer>
 
