@@ -12,14 +12,14 @@
   <meta property="og:site_name" content="PrismCam Studio" />
   <meta property="og:url" content="https://prismcam-studio.github.io/" />
   <meta property="og:title" content="PrismCam Studio — Free, Open-Source Virtual Camera for Apple Silicon Mac" />
-  <meta property="og:description" content="Free ManyCam Studio &amp; Camo alternative built natively in Swift &amp; Metal for Apple Silicon. Lightweight, quiet, 4.0 MB notarized DMG, zero subscriptions, zero watermarks, GPLv3 free forever." />
+  <meta property="og:description" content="Free ManyCam Studio &amp; Camo alternative built natively in Swift &amp; Metal for Apple Silicon. Lightweight, quiet, 4.2 MB notarized DMG, zero subscriptions, zero watermarks, GPLv3 free forever." />
   <meta property="og:image" content="https://prismcam-studio.github.io/assets/social-banner.png" />
   <meta property="og:image:width" content="1280" />
   <meta property="og:image:height" content="640" />
   <meta property="og:type" content="website" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="PrismCam Studio — Free, Open-Source Apple Silicon Virtual Camera" />
-  <meta name="twitter:description" content="Native Swift/Metal virtual webcam &amp; live studio optimized for Apple Silicon (4.0 MB DMG, GPLv3 Free Forever)." />
+  <meta name="twitter:description" content="Native Swift/Metal virtual webcam &amp; live studio optimized for Apple Silicon (4.2 MB DMG, GPLv3 Free Forever)." />
   <meta name="twitter:image" content="https://prismcam-studio.github.io/assets/social-banner.png" />
   <link rel="icon" type="image/png" href="assets/org-logo.png" />
   <link rel="stylesheet" href="styles.css" />
@@ -35,12 +35,12 @@
         "applicationSubCategory": "Virtual Webcam & Live Video Production Studio",
         "operatingSystem": "macOS 14.0+ (Apple Silicon M1, M2, M3, M4, M5)",
         "processorRequirements": "Apple Silicon (arm64)",
-        "softwareVersion": "1.2.1",
-        "fileSize": "4.0MB",
+        "softwareVersion": "1.3.0",
+        "fileSize": "4.2MB",
         "license": "https://www.gnu.org/licenses/gpl-3.0.en.html",
         "isAccessibleForFree": true,
         "url": "https://prismcam-studio.github.io/",
-        "downloadUrl": "https://github.com/prismcam-studio/prismcam-studio/releases/download/v1.2.1/PrismCamStudio-1.2.1-arm64.dmg",
+        "downloadUrl": "https://github.com/prismcam-studio/prismcam-studio/releases/download/v1.3.0/PrismCamStudio-1.3.0-arm64.dmg",
         "installUrl": "https://github.com/prismcam-studio/prismcam-studio/releases/latest",
         "softwareHelp": "https://prismcam-studio.github.io/#install",
         "image": "https://prismcam-studio.github.io/assets/social-banner.png",
@@ -100,7 +100,7 @@
             "name": "Why is PrismCam Studio less resource-intensive than paid tools like ManyCam?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Unlike cross-platform Electron or Qt webcam suites, PrismCam Studio is written natively in Swift and Metal exclusively for Apple Silicon—using a fused single-pass Metal TBDR uber-shader, zero-copy IOSurface capture, asynchronous Apple Neural Engine segmentation, hardware VideoToolbox encoding, occlusion-aware UI pausing, and a zero-idle CoreMediaIO extension."
+              "text": "Unlike cross-platform Electron or Qt webcam suites, PrismCam Studio is written natively in Swift and Metal exclusively for Apple Silicon—using a precompiled single-pass Metal TBDR uber-shader, zero-copy IOSurface capture and overlays, asynchronous Apple Neural Engine segmentation and face tracking, hardware VideoToolbox encoding, occlusion-aware UI pausing, and an idle-aware CoreMediaIO extension."
             }
           },
           {
@@ -195,7 +195,7 @@
             </div>
             <div>
               <dt>Installer Size</dt>
-              <dd>4.0 MB notarized DMG</dd>
+              <dd>4.2 MB notarized DMG</dd>
             </div>
             <div>
               <dt>Graphics &amp; AI</dt>
@@ -259,10 +259,11 @@
 
         <dl class="arch-list">
           <div class="arch-row">
-            <dt>Single-pass Metal compositor</dt>
+            <dt>Single-pass precompiled Metal compositor</dt>
             <dd>
-              YUV-to-RGB conversion, digital zoom, pan, flip, crop, color grading, rounded corners,
-              and borders execute inside one Tile-Based Deferred Rendering fragment pass.
+              Precompiled <code>default.metallib</code> shaders fuse YUV-to-RGB conversion, digital zoom, pan, flip,
+              crop, color grading, <code>.cube</code> 3D LUTs, AI virtual backgrounds, rounded corners, and borders
+              inside one Tile-Based Deferred Rendering pass—with zero-copy pooled <code>IOSurface</code> overlays.
             </dd>
           </div>
           <div class="arch-row">
@@ -275,16 +276,25 @@
           <div class="arch-row">
             <dt>Asynchronous Neural Engine AI</dt>
             <dd>
-              Person segmentation runs off the main render loop on the Apple Neural Engine with
-              temporal smoothing so background replacement stays fluid.
+              Person segmentation and Vision face landmarks run asynchronously off the render thread with
+              temporal smoothing so background replacement and face effects stay fluid.
             </dd>
           </div>
           <div class="arch-row">
-            <dt>Hardware VideoToolbox &amp; zero-idle camera</dt>
+            <dt>Hardware VideoToolbox &amp; idle-aware camera</dt>
             <dd>
-              4K60 H.264, HEVC, and ProRes recording plus RTMP encoding run on Apple's Media Engine.
-              The <code>CoreMediaIO</code> extension goes completely idle when no meeting app is watching,
-              and SwiftUI preview pauses automatically when the window is hidden.
+              4K60 H.264, HEVC, and ProRes recording plus RTMP/RTMPS encoding run on Apple's Media Engine.
+              The <code>CoreMediaIO</code> extension stops publishing frames when no meeting app is watching,
+              and hidden windows drop automatically into 1 Hz standby.
+            </dd>
+          </div>
+          <div class="arch-row">
+            <dt>Private by design &amp; verifiable builds</dt>
+            <dd>
+              Zero telemetry and zero third-party dependencies. Local/LAN and mobile companion feeds are off by default
+              and token-authenticated; RTMP keys and camera passwords live in macOS Keychain and are stripped from
+              project exports; Hardened Runtime with full library validation; signed, Apple-notarized, and verifiable
+              against public source via SHA-256 checksums.
             </dd>
           </div>
         </dl>
@@ -387,7 +397,7 @@
               </tr>
               <tr>
                 <td>Native Apple Silicon Swift &amp; Metal</td>
-                <td class="col-prism"><strong>Yes (4.0 MB DMG)</strong></td>
+                <td class="col-prism"><strong>Yes (4.2 MB DMG)</strong></td>
                 <td>Cross-platform</td>
                 <td>Partial</td>
                 <td>Cross-platform (Qt)</td>
@@ -545,9 +555,10 @@
             <summary>Why is PrismCam Studio less resource-intensive than paid tools like ManyCam?</summary>
             <p>
               Unlike cross-platform Electron or Qt webcam suites, PrismCam Studio is written natively in Swift and Metal
-              exclusively for Apple Silicon—using a fused single-pass Metal TBDR uber-shader, zero-copy <code>IOSurface</code>
-              capture, asynchronous Apple Neural Engine segmentation, hardware VideoToolbox encoding, occlusion-aware UI
-              pausing, and a zero-idle <code>CoreMediaIO</code> extension.
+              exclusively for Apple Silicon—using a precompiled single-pass Metal TBDR uber-shader, zero-copy
+              <code>IOSurface</code> capture and overlays, asynchronous Apple Neural Engine segmentation and face
+              tracking, hardware VideoToolbox encoding, occlusion-aware UI pausing, and an idle-aware
+              <code>CoreMediaIO</code> extension.
             </p>
           </details>
 
