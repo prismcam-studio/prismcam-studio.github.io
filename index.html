@@ -136,6 +136,7 @@
         <span>PrismCam Studio</span>
       </a>
       <nav class="nav" aria-label="Primary">
+        <a href="#demo">Demo</a>
         <a href="#why">Why</a>
         <a href="#architecture">Apple Silicon</a>
         <a href="#features">Features</a>
@@ -221,6 +222,38 @@
       </div>
     </section>
 
+    <!-- 58-Second Product & Architecture Walkthrough -->
+    <section id="demo" class="band demo-band">
+      <div class="wrap">
+        <div class="demo-header">
+          <div>
+            <h2>Watch the 58-second walkthrough</h2>
+            <p class="section-note">
+              Plain-English benefits first, followed by a live Simple &rarr; Pro demo and a quick look inside the Apple Silicon Metal pipeline &amp; security model.
+            </p>
+          </div>
+          <div class="demo-chapters" aria-label="Video chapters">
+            <span>0:12 Benefits</span>
+            <span>0:19 Live Demo</span>
+            <span>0:42 Metal &amp; Security</span>
+          </div>
+        </div>
+        <div class="video-frame">
+          <video
+            controls
+            playsinline
+            preload="metadata"
+            poster="assets/prismcam-launch-poster.jpg"
+            aria-label="PrismCam Studio 58-second launch walkthrough video"
+          >
+            <source src="assets/prismcam-launch.mp4" type="video/mp4" />
+            Your browser does not support native HTML5 video.
+            <a href="assets/prismcam-launch.mp4">Download the 1080p60 walkthrough MP4</a>.
+          </video>
+        </div>
+      </div>
+    </section>
+
     <!-- Editorial Manifesto (Single Readable Column, Not 3 Boxes) -->
     <section id="why" class="band">
       <div class="wrap split-section">
@@ -294,9 +327,13 @@
           <div class="arch-row">
             <dt>Private by design &amp; verifiable builds</dt>
             <dd>
-              Zero telemetry and zero third-party dependencies. Local/LAN, MCP, and mobile companion feeds are off by default
-              and Keychain token-authenticated; RTMP keys and camera passwords live in macOS Keychain and are stripped from
-              project exports; Hardened Runtime with full library validation; CI-built, Developer ID signed, Apple-notarized,
+              Zero telemetry and zero third-party dependencies. Local/LAN, MCP, and mobile companion feeds are off by default;
+              the Local AI Bridge uses a private 0600 Unix socket (zero open TCP ports) with Keychain HMAC auth, Apple
+              code-signing inspection, and two-phase 4-digit pairing-code approval (blocking exec-swap / dev-cert spoofing
+              in desktop AI apps, with critical script-hop warnings for terminal CLIs); CMIO sink verification is
+              best-effort within macOS’s extension sandbox; RTMP keys and camera passwords live in macOS Keychain and are
+              stripped from project exports; Hardened Runtime with full library validation; CI-built, Developer ID signed,
+              Apple-notarized,
               and verifiable against public source via SLSA Build Provenance Attestations and SHA-256 checksums.
             </dd>
           </div>
